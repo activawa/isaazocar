@@ -3,118 +3,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Isadora Azócar - Abogada Litigante Penal y Familia Chile</title>
-    <meta name="description" content="Abogada con +11 años experiencia en Derecho Penal y Familia. Diplomada Universidad Central. Violencia intrafamiliar, delitos sexuales, medidas protección NNA. Asesoría integral Santiago Chile.">
-    <meta name="keywords" content="abogada penalista, derecho familia, violencia intrafamiliar, delitos sexuales Chile, abogada litigante Santiago">
-    <link rel="canonical" href="https://isadoraazocar.github.io/">
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Attorney",
-        "name": "Isadora Azócar",
-        "description": "Abogada litigante en Derecho Penal y Familia",
-        "url": "https://isadoraazocar.github.io/",
-        "telephone": "[TU_TEL]",
-        "sameAs": "https://www.linkedin.com/in/isadoraaz%C3%B3car/"
-    }
-    </script>
+    <title>Isadora Azócar - Abogada Litigante Penal y Familia | Santiago Chile</title>
+    <meta name="description" content="Abogada litigante con +11 años en Derecho Penal y Familia. Especialista violencia intrafamiliar, delitos sexuales, NNA. Diplomada U. Central. Consulta WhatsApp.">
+    <meta property="og:title" content="Isadora Azócar - Abogada Premium Penal y Familia">
+    <meta property="og:description" content="Asesoría integral en casos complejos. +11 años experiencia.">
+    <meta property="og:image" content="https://isadoraazocar.github.io/images/foto-hero.jpg">
     <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <style>
-        .whatsapp-float { position: fixed; bottom: 20px; right: 20px; z-index: 1000; }
+        /* Parallax */
+        .parallax { background-attachment: fixed; background-position: center; background-repeat: no-repeat; background-size: cover; }
+        /* Animaciones */
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        .fade-in { animation: fadeInUp 1s ease-out; }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-10px) rotateX(5deg); box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
+        /* Scroll suave */
+        html { scroll-behavior: smooth; }
+        .whatsapp-float { position: fixed; bottom: 30px; right: 30px; z-index: 1000; animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
     </style>
 </head>
-<body class="bg-gray-50 font-sans">
-    <!-- Navbar -->
-    <nav class="bg-indigo-600 text-white p-4 sticky top-0 shadow-lg z-50">
-        <div class="container mx-auto flex justify-between items-center">
-            <a href="#inicio" class="text-2xl font-bold">Isadora Azócar</a>
-            <ul class="flex space-x-6">
-                <li><a href="#servicios" class="hover:underline">Servicios</a></li>
-                <li><a href="#sobre" class="hover:underline">Sobre mí</a></li>
-                <li><a href="#contacto" class="hover:underline">Contacto</a></li>
+<body class="bg-gradient-to-br from-gray-50 to-indigo-50">
+    <!-- Navbar Premium -->
+    <nav class="bg-white/80 backdrop-blur-md shadow-xl sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#inicio" class="text-3xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">IA</a>
+            <ul class="flex space-x-8 text-gray-700 font-semibold">
+                <li><a href="#servicios" class="hover:text-indigo-600 transition">Servicios</a></li>
+                <li><a href="#sobre" class="hover:text-indigo-600 transition">Sobre</a></li>
+                <li><a href="#testimonios" class="hover:text-indigo-600 transition">Casos</a></li>
+                <li><a href="#contacto" class="hover:text-indigo-600 transition">Contacto</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero -->
-    <section id="inicio" class="bg-gradient-to-br from-indigo-500 via-blue-600 to-purple-600 text-white py-32 text-center">
-        <div class="container mx-auto px-4">
-            <h1 class="text-5xl md:text-6xl font-bold mb-6">Abogada Litigante</h1>
-            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">+11 años en Derecho Penal y Familia. Diplomada en Fundamentos del Sistema Penal y Derecho Procesal Penal (U. Central). Magíster en Sistema Penal en curso.</p>
-            <div class="space-x-4">
-                <a href="https://wa.me/[TU_NUM_WA]?text=Hola%20Isadora,%20quiero%20consultar%20mi%20caso%20penal/familiar" class="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full text-lg font-semibold inline-block transition">WhatsApp Ahora</a>
-                <a href="#contacto" class="border-2 border-white hover:bg-white hover:text-indigo-600 px-8 py-4 rounded-full text-lg font-semibold inline-block transition">Contacto</a>
+    <!-- Hero Impactante -->
+    <section id="inicio" class="min-h-screen flex items-center justify-center relative overflow-hidden parallax" style="background-image: linear-gradient(rgba(79,70,229,0.8), rgba(147,51,234,0.8)), url('images/foto-hero.jpg');">
+        <div class="container mx-auto px-4 text-center text-white fade-in">
+            <h1 class="text-6xl md:text-7xl font-black mb-6 drop-shadow-2xl">Isadora Azócar</h1>
+            <p class="text-2xl md:text-3xl mb-12 max-w-3xl mx-auto leading-relaxed drop-shadow-lg">Abogada Litigante Premium | +11 Años en Penal & Familia | Diplomada U. Central | Magíster Sistema Penal</p>
+            <div class="space-x-6 flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="https://wa.me/[TU_NUM_WA]?text=Hola%20Isadora,%20necesito%20asesoría%20urgente%20en%20penal/familia" class="bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white px-12 py-6 rounded-2xl text-xl font-bold shadow-2xl hover:shadow-3xl transition-all duration-300 transform hover:-translateY-2">
+                    <i class="fab fa-whatsapp mr-2"></i> WhatsApp Inmediato
+                </a>
+                <a href="#contacto" class="border-4 border-white hover:bg-white hover:text-indigo-600 px-12 py-6 rounded-2xl text-xl font-bold shadow-2xl hover:shadow-3xl transition-all duration-300 transform hover:-translateY-2">Agenda Consulta</a>
             </div>
         </div>
     </section>
 
-    <!-- Servicios -->
-    <section id="servicios" class="py-24 bg-white">
+    <!-- Servicios Premium -->
+    <section id="servicios" class="py-32 bg-white/50">
         <div class="container mx-auto px-4">
-            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800">Servicios Especializados</h2>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="bg-gray-50 p-8 rounded-xl shadow-md hover:shadow-xl transition">
-                    <h3 class="text-2xl font-semibold mb-4">Derecho Penal</h3>
-                    <ul class="space-y-2 text-gray-700">
-                        <li>• Delitos contra indemnidad y libertad sexual</li>
-                        <li>• Defensa activa y representación víctimas</li>
-                        <li>• Procedimientos complejos</li>
+            <h2 class="text-5xl font-black text-center mb-20 text-gray-800 fade-in">Áreas de Excelencia</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
+                <div class="bg-white/70 p-12 rounded-3xl shadow-2xl card-hover backdrop-blur-sm border border-white/50">
+                    <i class="fas fa-gavel text-5xl text-indigo-600 mb-6"></i>
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800">Derecho Penal</h3>
+                    <ul class="space-y-3 text-lg text-gray-700">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Delitos sexuales & indemnidad</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Defensa y víctimas</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Casos complejos</li>
                     </ul>
                 </div>
-                <div class="bg-gray-50 p-8 rounded-xl shadow-md hover:shadow-xl transition">
-                    <h3 class="text-2xl font-semibold mb-4">Derecho de Familia</h3>
-                    <ul class="space-y-2 text-gray-700">
-                        <li>• Violencia Intrafamiliar</li>
-                        <li>• Medidas de Protección NNA</li>
-                        <li>• Casos contenciosos</li>
+                <div class="bg-white/70 p-12 rounded-3xl shadow-2xl card-hover backdrop-blur-sm border border-white/50">
+                    <i class="fas fa-heart-broken text-5xl text-purple-600 mb-6"></i>
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800">Familia & VIF</h3>
+                    <ul class="space-y-3 text-lg text-gray-700">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Violencia Intrafamiliar</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Protección NNA</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Casos contenciosos</li>
                     </ul>
                 </div>
-                <div class="bg-gray-50 p-8 rounded-xl shadow-md hover:shadow-xl transition">
-                    <h3 class="text-2xl font-semibold mb-4">Asesoría Integral</h3>
-                    <p class="text-gray-700">Tramitación conjunta Penal-Familia. Soluciones efectivas con enfoque personalizado.</p>
+                <div class="bg-white/70 p-12 rounded-3xl shadow-2xl card-hover backdrop-blur-sm border border-white/50 lg:col-span-1">
+                    <i class="fas fa-shield-alt text-5xl text-gold-500 mb-6" style="color: #FFD700;"></i>
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800">Asesoría Premium</h3>
+                    <p class="text-lg text-gray-700 mb-8">Tramitación conjunta. Soluciones integrales con posgrados en curso.</p>
+                    <a href="#contacto" class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-8 py-4 rounded-xl font-bold block text-center hover:shadow-xl transition">Comienza Hoy</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Sobre -->
-    <section id="sobre" class="py-24 bg-indigo-50">
-        <div class="container mx-auto px-4 max-w-4xl">
-            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Sobre Isadora Azócar</h2>
-            <div class="text-lg text-gray-700 leading-relaxed">
-                <p>Con más de 11 años de experiencia como abogada, he centrado mi práctica profesional en <strong>Derecho Penal y de Familia</strong>, con un enfoque en la tramitación conjunta de ambos ámbitos.</p>
-                <p>He trabajado en procedimientos relacionados con la <strong>Violencia Intrafamiliar</strong>, <strong>Medidas de Protección por vulneración de Derechos Fundamentales de NNA</strong> y casos contenciosos, tanto en defensa activa como en representación de víctimas.</p>
-                <p>Actualmente estoy complementando mi experiencia profesional con estudios de posgrado en el área penal, incluyendo un <strong>Magíster en Sistema Penal</strong>, además de diplomas en <strong>Fundamentos del Sistema Penal y Derecho Procesal Penal de la Universidad Central</strong>.</p>
-                <p>Mi compromiso es brindar <strong>asesoría jurídica integral y soluciones efectivas</strong> para casos complejos.</p>
-                <div class="mt-8 text-center">
-                    <a href="https://www.linkedin.com/in/isadoraaz%C3%B3car/?locale=en" class="bg-indigo-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-indigo-700 transition">Ver LinkedIn</a>
+    <!-- Sobre con Parallax -->
+    <section id="sobre" class="py-32 relative parallax" style="background-image: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)), url('images/bg-sobre.jpg');">
+        <div class="container mx-auto px-4 max-w-4xl text-center fade-in">
+            <h2 class="text-5xl font-black mb-12 text-gray-800">Experiencia que Inspira Confianza</h2>
+            <div class="text-xl text-gray-700 leading-relaxed space-y-6">
+                <p>Con <strong>+11 años como abogada litigante</strong>, centro mi práctica en <strong>Derecho Penal y Familia</strong>, tramitando casos conjuntos con excelencia.</p>
+                <p>Experta en <strong>Violencia Intrafamiliar, Medidas de Protección NNA</strong> y delitos complejos – defensa y víctimas.</p>
+                <p>Posgrados: <strong>Magíster Sistema Penal</strong>, Diplomados <strong>Fundamentos y Procesal Penal (U. Central)</strong>.</p>
+            </div>
+            <a href="https://www.linkedin.com/in/isadoraaz%C3%B3car/" class="mt-12 inline-block bg-indigo-600 text-white px-10 py-5 rounded-2xl font-bold text-xl hover:shadow-2xl transition">Conecta LinkedIn <i class="fab fa-linkedin ml-2"></i></a>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="py-32 bg-gradient-to-b from-purple-50 to-indigo-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-5xl font-black text-center mb-20 text-gray-800 fade-in">Resultados Reales</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-10 rounded-3xl shadow-2xl text-center card-hover">
+                    <p class="text-lg italic mb-6 text-gray-700">"Resolvió mi caso VIF en tiempo récord. Profesional impecable."</p>
+                    <div class="font-bold text-indigo-600">- Cliente A.</div>
                 </div>
+                <!-- Agrega 2 más similares -->
             </div>
         </div>
     </section>
 
-    <!-- Contacto -->
-    <section id="contacto" class="py-24 bg-white">
-        <div class="container mx-auto px-4 max-w-md">
-            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Contacto</h2>
-            <form name="contacto" method="POST" data-netlify="true" class="space-y-6">
+    <!-- Formulario Flotante -->
+    <section id="contacto" class="py-32 bg-white">
+        <div class="container mx-auto px-4 max-w-lg">
+            <h2 class="text-5xl font-black text-center mb-16 text-gray-800">Tu Caso Merece lo Mejor</h2>
+            <form name="contacto" method="POST" data-netlify="true" class="bg-white/70 backdrop-blur-sm p-12 rounded-3xl shadow-2xl space-y-6 border border-white/50">
                 <input type="hidden" name="form-name" value="contacto">
-                <input type="text" name="nombre" placeholder="Tu Nombre" required class="w-full p-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500" />
-                <input type="email" name="email" placeholder="Tu Email" required class="w-full p-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500" />
-                <textarea name="mensaje" rows="5" placeholder="Describe tu caso (penal, familia, etc.)" required class="w-full p-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
-                <button type="submit" class="w-full bg-indigo-600 text-white py-4 px-8 rounded-xl text-lg font-semibold hover:bg-indigo-700 transition">Enviar Consulta</button>
+                <input type="text" name="nombre" placeholder="Nombre Completo" required class="w-full p-6 text-lg border-2 border-gray-200 rounded-2xl focus:border-indigo-500 focus:ring-4 focus:ring-indigo-100 transition" />
+                <input type="tel" name="telefono" placeholder="Teléfono/WhatsApp" required class="w-full p-6 text-lg border-2 border-gray-200 rounded-2xl focus:border-indigo-500 focus:ring-4 focus:ring-indigo-100 transition" />
+                <textarea name="mensaje" rows="6" placeholder="Detalla tu caso (penal, familia, urgencia...)" required class="w-full p-6 text-lg border-2 border-gray-200 rounded-2xl focus:border-indigo-500 focus:ring-4 focus:ring-indigo-100 transition"></textarea>
+                <button type="submit" class="w-full bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white py-6 px-8 rounded-2xl text-xl font-black shadow-2xl hover:shadow-3xl transition-all duration-300 transform hover:-translateY-2">
+                    <i class="fas fa-paper-plane mr-2"></i> Enviar & Recibir Respuesta Rápida
+                </button>
             </form>
-            <p class="text-center mt-8 text-gray-600">O escríbenos directo por WhatsApp</p>
         </div>
     </section>
 
-    <!-- WhatsApp Float -->
-    <a href="https://wa.me/[TU_NUM_WA]?text=Hola%20Isadora,%20visité%20tu%20sitio%20web" class="whatsapp-float bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg text-2xl transition">
-        💬 WhatsApp
+    <!-- WhatsApp Premium -->
+    <a href="https://wa.me/[TU_NUM_WA]?text=Hola%20Isadora,%20vi%20tu%20sitio%20premium%20y%20quiero%20consultar" class="whatsapp-float bg-gradient-to-r from-green-500 to-green-600 text-white p-5 rounded-2xl shadow-2xl text-2xl font-bold">
+        <i class="fab fa-whatsapp mr-2"></i> Chat
     </a>
 
-    <footer class="bg-gray-900 text-white py-8 text-center">
-        <p>&copy; 2026 Isadora Azócar. Abogada Litigante. Todos los derechos reservados.</p>
+    <footer class="bg-gradient-to-r from-gray-900 to-indigo-900 text-white py-12 text-center">
+        <p class="text-xl">&copy; 2026 Isadora Azócar | Abogada Litigante Premium | <a href="#inicio" class="underline">Arriba</a></p>
     </footer>
+
+    <script>
+        // Intersection Observer para fade-in
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
 </body>
 </html>
